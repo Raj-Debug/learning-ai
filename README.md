@@ -1,7 +1,7 @@
 # learning-ai
 
-Hands-on AI engineering exercises built in Node.js (ESM).
+personal notes and small node.js scripts as i learn ai engineering.
 
-## Modules
+## folders
 
-- [`learning-structured-outputs`](./learning-structured-outputs): Strict JSON extraction with Zod schemas, `@google/genai`, prompt-injection guards, token budgeting, and retry handling.
+- `learning-structured-outputs` - extracting cricket ball events as strict json with gemini and zod
